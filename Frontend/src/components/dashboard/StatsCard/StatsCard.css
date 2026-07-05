@@ -1,0 +1,11 @@
+.stats-card { display: flex; align-items: center; gap: var(--space-4); padding: var(--space-5); border-radius: var(--radius-lg); }
+
+.stats-card__icon-wrap { display: grid; place-items: center; width: 42px; height: 42px; border-radius: var(--radius-md); flex-shrink: 0; }
+.stats-card--primary .stats-card__icon-wrap { background: rgba(var(--color-primary-rgb), 0.16); color: var(--color-primary); }
+.stats-card--secondary .stats-card__icon-wrap { background: rgba(var(--color-secondary-rgb), 0.16); color: var(--color-secondary); }
+.stats-card--success .stats-card__icon-wrap { background: rgba(var(--color-success-rgb), 0.16); color: var(--color-success); }
+.stats-card--neutral .stats-card__icon-wrap { background: var(--surface-hover); color: var(--text-secondary); }
+
+.stats-card__meta { display: flex; flex-direction: column; }
+.stats-card__value { font-size: var(--fs-xl); font-weight: var(--fw-semibold); color: var(--text-primary); line-height: 1; }
+.stats-card__label { font-size: var(--fs-xs); margin-top: 4px; }

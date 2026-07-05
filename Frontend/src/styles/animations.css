@@ -1,0 +1,67 @@
+/* ==========================================================================
+   Shared keyframes. Framer Motion handles component-level orchestration;
+   these cover ambient / CSS-only motion (backgrounds, skeletons, the Flow
+   Ribbon signature) so it keeps running independent of React render cycles.
+   ========================================================================== */
+
+@keyframes flowRibbon {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.flow-ribbon {
+  background: linear-gradient(90deg, #5B6EF5, #9B5DE5, #5B6EF5);
+  background-size: 200% 100%;
+  animation: flowRibbon 3.2s var(--ease-in-out) infinite;
+}
+
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--surface) 0%, var(--surface-hover) 50%, var(--surface) 100%);
+  background-size: 800px 100%;
+  animation: shimmer 1.6s linear infinite;
+  border-radius: var(--radius-sm);
+}
+
+@keyframes floatBlob {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33%      { transform: translate(24px, -32px) scale(1.06); }
+  66%      { transform: translate(-20px, 18px) scale(0.96); }
+}
+
+.floating-blob {
+  animation: floatBlob 14s var(--ease-in-out) infinite;
+  filter: blur(60px);
+  will-change: transform;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in-up {
+  animation: fadeInUp var(--duration-slow) var(--ease-out) both;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(var(--color-primary-rgb), 0.4); }
+  50%      { box-shadow: 0 0 0 8px rgba(var(--color-primary-rgb), 0); }
+}
+
+.pulse-glow {
+  animation: pulseGlow 2s var(--ease-in-out) infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.spin {
+  animation: spin 0.8s linear infinite;
+}

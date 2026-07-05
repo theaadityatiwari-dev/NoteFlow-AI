@@ -1,0 +1,17 @@
+.fab {
+  position: fixed;
+  bottom: var(--space-8);
+  right: var(--space-8);
+  width: 58px;
+  height: 58px;
+  border-radius: var(--radius-full);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  box-shadow: var(--shadow-glow-primary);
+  z-index: var(--z-navbar);
+}
+
+@media (max-width: 640px) {
+  .fab { bottom: var(--space-5); right: var(--space-5); width: 52px; height: 52px; }
+}

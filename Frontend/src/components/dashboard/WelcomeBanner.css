@@ -1,0 +1,23 @@
+.welcome-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  background: var(--gradient-flow);
+  color: #fff;
+  isolation: isolate;
+}
+
+.welcome-banner__content { position: relative; z-index: 1; display: flex; flex-direction: column; gap: var(--space-2); max-width: 520px; }
+.welcome-banner .text-eyebrow { color: rgba(255, 255, 255, 0.75); }
+.welcome-banner h2 { color: #fff; font-size: var(--fs-2xl); }
+.welcome-banner p { color: rgba(255, 255, 255, 0.85); }
+
+.welcome-banner__blob { position: absolute; border-radius: 50%; opacity: 0.5; }
+.welcome-banner__blob--a { width: 280px; height: 280px; background: rgba(255, 255, 255, 0.25); top: -120px; right: -60px; }
+.welcome-banner__blob--b { width: 200px; height: 200px; background: rgba(255, 255, 255, 0.18); bottom: -100px; right: 120px; }
+
+@media (max-width: 640px) {
+  .welcome-banner { padding: var(--space-6); }
+  .welcome-banner h2 { font-size: var(--fs-xl); }
+}

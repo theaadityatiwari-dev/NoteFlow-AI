@@ -1,0 +1,23 @@
+.page-transition {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 100%;
+  animation: pageFadeIn 0.25s ease-out forwards;
+}
+
+.page-transition.is-animating {
+  opacity: 0;
+  animation: none;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,204 @@
+/* ==========================================================================
+   NoteFlow AI — Design Tokens
+   Single source of truth for color, spacing, radius, shadow, and motion.
+   ========================================================================== */
+
+:root {
+  /* ---- Brand ---- */
+  --color-primary-h: 234;
+  --color-primary: #5B6EF5;
+  --color-primary-rgb: 91, 110, 245;
+  --color-primary-hover: #4A5CE0;
+  --color-primary-active: #3C4DCC;
+
+  --color-secondary: #9B5DE5;
+  --color-secondary-rgb: 155, 93, 229;
+
+  --gradient-flow: linear-gradient(135deg, #5B6EF5 0%, #9B5DE5 100%);
+  --gradient-flow-soft: linear-gradient(135deg, rgba(91,110,245,0.16) 0%, rgba(155,93,229,0.16) 100%);
+
+  /* ---- Semantic ---- */
+  --color-success: #34D399;
+  --color-success-rgb: 52, 211, 153;
+  --color-warning: #FBBF24;
+  --color-warning-rgb: 251, 191, 36;
+  --color-danger: #F87171;
+  --color-danger-rgb: 248, 113, 113;
+
+  /* ---- Neutral scale (dark mode default) ---- */
+  --neutral-0: #0A0B0F;
+  --neutral-50: #101218;
+  --neutral-100: #15171F;
+  --neutral-200: #1C1F29;
+  --neutral-300: #262A36;
+  --neutral-400: #363B49;
+  --neutral-500: #545A6B;
+  --neutral-600: #7B8194;
+  --neutral-700: #A3A9B8;
+  --neutral-800: #CDD1DC;
+  --neutral-900: #F2F3F6;
+
+  /* ---- Surfaces ---- */
+  --bg-base: var(--neutral-0);
+  --bg-elevated: var(--neutral-50);
+  --surface: var(--neutral-100);
+  --surface-hover: var(--neutral-200);
+  --surface-glass: rgba(255, 255, 255, 0.05);
+  --surface-glass-strong: rgba(255, 255, 255, 0.08);
+  --surface-glass-border: rgba(255, 255, 255, 0.09);
+
+  --overlay: rgba(6, 7, 10, 0.6);
+
+  /* ---- Text ---- */
+  --text-primary: var(--neutral-900);
+  --text-secondary: var(--neutral-700);
+  --text-tertiary: var(--neutral-600);
+  --text-inverse: var(--neutral-0);
+  --text-on-brand: #FFFFFF;
+
+  /* ---- Border ---- */
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-default: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.2);
+
+  /* ---- Shadow ---- */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.4);
+  --shadow-glow-primary: 0 0 0 1px rgba(var(--color-primary-rgb), 0.4), 0 8px 32px rgba(var(--color-primary-rgb), 0.25);
+  --shadow-glow-secondary: 0 0 0 1px rgba(var(--color-secondary-rgb), 0.35), 0 8px 32px rgba(var(--color-secondary-rgb), 0.2);
+
+  /* ---- Blur ---- */
+  --blur-sm: 8px;
+  --blur-md: 16px;
+  --blur-lg: 28px;
+  --blur-xl: 40px;
+
+  /* ---- Radius ---- */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 999px;
+
+  /* ---- Spacing (4px base) ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* ---- Typography ---- */
+  --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+  --font-display: 'Poppins', var(--font-ui);
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+
+  --fs-xs: clamp(0.72rem, 0.7rem + 0.1vw, 0.78rem);
+  --fs-sm: clamp(0.82rem, 0.8rem + 0.1vw, 0.875rem);
+  --fs-base: clamp(0.9375rem, 0.92rem + 0.1vw, 1rem);
+  --fs-md: clamp(1.05rem, 1rem + 0.25vw, 1.125rem);
+  --fs-lg: clamp(1.2rem, 1.1rem + 0.4vw, 1.375rem);
+  --fs-xl: clamp(1.5rem, 1.3rem + 0.8vw, 1.875rem);
+  --fs-2xl: clamp(1.9rem, 1.6rem + 1.2vw, 2.5rem);
+  --fs-3xl: clamp(2.4rem, 2rem + 2vw, 3.5rem);
+
+  --lh-tight: 1.2;
+  --lh-normal: 1.5;
+  --lh-relaxed: 1.7;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 400ms;
+
+  /* ---- Layout ---- */
+  --sidebar-width: 264px;
+  --sidebar-width-collapsed: 84px;
+  --navbar-height: 72px;
+  --content-max-width: 1440px;
+
+  --z-navbar: 40;
+  --z-sidebar: 50;
+  --z-dropdown: 60;
+  --z-modal: 100;
+  --z-toast: 110;
+}
+
+/* ---- Light theme overrides ---- */
+:root[data-theme='light'] {
+  --neutral-0: #F7F8FA;
+  --neutral-50: #FFFFFF;
+  --neutral-100: #FFFFFF;
+  --neutral-200: #EEF0F4;
+  --neutral-300: #E2E5EC;
+  --neutral-400: #CBD0DB;
+  --neutral-500: #9AA1B2;
+  --neutral-600: #6B7284;
+  --neutral-700: #4A4F5E;
+  --neutral-800: #2A2D38;
+  --neutral-900: #14161C;
+
+  --bg-base: var(--neutral-0);
+  --bg-elevated: var(--neutral-50);
+  --surface: var(--neutral-50);
+  --surface-hover: var(--neutral-200);
+  --surface-glass: rgba(255, 255, 255, 0.55);
+  --surface-glass-strong: rgba(255, 255, 255, 0.75);
+  --surface-glass-border: rgba(20, 22, 28, 0.06);
+
+  --overlay: rgba(20, 22, 28, 0.35);
+
+  --border-subtle: rgba(20, 22, 28, 0.06);
+  --border-default: rgba(20, 22, 28, 0.1);
+  --border-strong: rgba(20, 22, 28, 0.16);
+
+  --shadow-xs: 0 1px 2px rgba(20, 22, 28, 0.06);
+  --shadow-sm: 0 2px 8px rgba(20, 22, 28, 0.08);
+  --shadow-md: 0 8px 24px rgba(20, 22, 28, 0.1);
+  --shadow-lg: 0 16px 48px rgba(20, 22, 28, 0.14);
+}
+
+/* ---- Auto theme (falls back to system) ---- */
+@media (prefers-color-scheme: light) {
+  :root[data-theme='auto'] {
+    --neutral-0: #F7F8FA;
+    --neutral-50: #FFFFFF;
+    --neutral-100: #FFFFFF;
+    --neutral-200: #EEF0F4;
+    --neutral-300: #E2E5EC;
+    --neutral-400: #CBD0DB;
+    --neutral-500: #9AA1B2;
+    --neutral-600: #6B7284;
+    --neutral-700: #4A4F5E;
+    --neutral-800: #2A2D38;
+    --neutral-900: #14161C;
+    --bg-base: var(--neutral-0);
+    --bg-elevated: var(--neutral-50);
+    --surface: var(--neutral-50);
+    --surface-hover: var(--neutral-200);
+    --surface-glass: rgba(255, 255, 255, 0.55);
+    --surface-glass-strong: rgba(255, 255, 255, 0.75);
+    --surface-glass-border: rgba(20, 22, 28, 0.06);
+    --overlay: rgba(20, 22, 28, 0.35);
+    --border-subtle: rgba(20, 22, 28, 0.06);
+    --border-default: rgba(20, 22, 28, 0.1);
+    --border-strong: rgba(20, 22, 28, 0.16);
+  }
+}

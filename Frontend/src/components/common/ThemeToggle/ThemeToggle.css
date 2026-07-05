@@ -1,0 +1,60 @@
+.theme-toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--radius-full);
+}
+
+.theme-toggle__option {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-full);
+  color: var(--text-tertiary);
+  transition: color var(--duration-base) var(--ease-out),
+              transform var(--duration-fast) var(--ease-out);
+  z-index: 1;
+}
+
+.theme-toggle__option:hover {
+  color: var(--text-secondary);
+}
+
+.theme-toggle__option:active {
+  transform: scale(0.9);
+}
+
+.theme-toggle__option.is-active {
+  color: var(--text-on-brand);
+}
+
+.theme-toggle__option:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.theme-toggle__indicator {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-full);
+  background: var(--gradient-flow);
+  box-shadow: var(--shadow-glow-primary);
+  z-index: -1;
+}
+
+.theme-toggle__icon {
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+}
+
+@media (max-width: 480px) {
+  .theme-toggle__option {
+    width: 28px;
+    height: 28px;
+  }
+}
